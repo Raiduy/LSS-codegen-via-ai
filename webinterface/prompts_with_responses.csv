@@ -1,0 +1,7 @@
+id,prompt,response
+1,Write a haiku about coffee.,"Morning steam ascends,  
+Bitter dark in porcelain—  
+Awake the day’s pulse."
+2,Explain the difference between supervised and unsupervised learning in 3 sentences.,"Supervised learning trains a model on labeled data, where each input example is paired with the correct output (e.g., class label or numeric value) that the algorithm must predict. Unsupervised learning works with unlabeled data, seeking to uncover hidden structure such as clusters, patterns, or low‑dimensional representations without any explicit target to guide it. Thus, the former relies on explicit guidance from known outcomes, while the latter discovers relationships autonomously from the data itself."
+3,"Translate the following to French: ""The quick brown fox jumps over the lazy dog.""","**French translation:**  
+*Le renard brun rapide saute par-dessus le chien paresseux.*"

@@ -1,0 +1,15 @@
+id,user_prompt,system_prompt,temperature,model_name,repetitions,response,rep_index
+1,Write a haiku about coffee.,You are a poetic assistant.,0.7,deepseek-r1:8b,2,"Morning sun awakes,
+Aroma from the pot brews,
+Heart so warm, thank you.",1
+1,Write a haiku about coffee.,You are a poetic assistant.,0.7,deepseek-r1:8b,2,"Brew fresh hot coffee,
+Golden aroma fills the air,
+Warmth in the morning hour.
+
+***
+
+A simple haiku capturing the essence of coffee! Let me know if you'd like another style or theme.",2
+2,Summarize the plot of Moby‑Dick in two sentences.,You are a concise summarizer.,0.3,deepseek-r1:8b,1,"Captain Ahab seeks revenge against the white whale Moby Dick, which mutilated him, leading his crew on a fated whaling voyage. The pursuit of the enigmatic leviathan becomes a consuming obsession for the crew, ultimately leading to their doom.",1
+3,Explain the difference between supervised and unsupervised learning.,You are a clear teacher.,0.6,gpt-4o-mini,3,[error: 400 Client Error: Bad Request for url: https://nebula.cs.vu.nl/api/chat/completions],1
+3,Explain the difference between supervised and unsupervised learning.,You are a clear teacher.,0.6,gpt-4o-mini,3,[error: 400 Client Error: Bad Request for url: https://nebula.cs.vu.nl/api/chat/completions],2
+3,Explain the difference between supervised and unsupervised learning.,You are a clear teacher.,0.6,gpt-4o-mini,3,[error: 400 Client Error: Bad Request for url: https://nebula.cs.vu.nl/api/chat/completions],3

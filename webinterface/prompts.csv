@@ -1,0 +1,4 @@
+id,user_prompt,system_prompt,temperature,model_name,repetitions
+1,Write a haiku about coffee.,You are a poetic assistant.,0.7,deepseek-r1:8b,2
+2,Summarize the plot of Moby‑Dick in two sentences.,You are a concise summarizer.,0.3,deepseek-r1:8b,1
+3,Explain the difference between supervised and unsupervised learning.,You are a clear teacher.,0.6,gpt-4o-mini,3
